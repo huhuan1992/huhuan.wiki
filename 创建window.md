@@ -5,7 +5,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
     window = UIWindow(frame: UIScreen.main.bounds)  
     window?.backgroundColor = UIColor.white  
     // 设置window的根控制器  
-    window?.rootViewController = MainViewController()  
+    window?.rootViewController = 根控制器  
     window?.makeKeyAndVisible()
     return true
  }
