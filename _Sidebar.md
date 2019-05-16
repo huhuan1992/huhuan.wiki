@@ -2,6 +2,7 @@
 * [01-String](https://github.com/huhuan1992/huhuan/wiki/String)
 * [02-break、return、continue](https://github.com/huhuan1992/huhuan/wiki/break、return、continue)
 * [03-异常处理throws](https://github.com/huhuan1992/huhuan/wiki/异常处理throws)
+* [04-正则表达式](https://github.com/huhuan1992/huhuan/wiki/正则表达式)
 
 ## Objective-C
 * 
