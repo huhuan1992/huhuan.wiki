@@ -11,10 +11,22 @@ https://developer.apple.com/design/human-interface-guidelines/ios/icons-and-imag
 tabbar_功能@2x.png  
 tabbar_功能@3x.png  
 tabbar_功能_highlighted@2x.png  
-tabbar_功能_highlighted@3x.png
+tabbar_功能_highlighted@3x.png  
+(3)设置全局属性，如颜色  
+```
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+   // 设置全局颜色
+   UITabBar.appearance().tintColor = UIColor.orange
+   return true
+}
+
+```
 # 3.导航栏控制器(UINavigationController)  
 (1)苹果导航栏图标尺寸
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/ukLpT.KQ*vrgxbgTgu8YflyK3.XO4cSPp*5xOJTi3VM!/b/dL4AAAAAAAAA&bo=EAYCAgAAAAADBzQ!&rf=viewer_4" width="700">  
+4.隐藏导航栏
+(1)tabbar切换隐藏导航栏：常见APP中切换至我的界面，隐藏导航栏，显示状态栏；切换到其他界面，显示导航栏；
+(2)界面跳转隐藏导航栏
 # 4.Swift代码  
 (1)创建继承自UITabBarController的控制器MainTabbarController  
 (2)封装添加子控制器的方法
@@ -39,6 +51,8 @@ private func addChild(_ childController: UIViewController, title : String, image
 addChild(对应的控制器, title: "标题", imageName: "图片名") 如： 
 ```
 addChild(MessageViewController(), title: "消息", imageName: "tabbar_message_center")  
-```
+```  
+截图：  
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/uEF7LkKvCigllK.1NRcXYL0HosLtmUjPctBG4xw.s3c!/b/dFQBAAAAAAAA&bo=AAYeBAAAAAADBz4!&rf=viewer_4" width="700"> 
 # 5.OC代码
  
