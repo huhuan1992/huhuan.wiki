@@ -24,9 +24,9 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 # 3.导航栏控制器(UINavigationController)  
 (1)苹果导航栏图标尺寸
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/ukLpT.KQ*vrgxbgTgu8YflyK3.XO4cSPp*5xOJTi3VM!/b/dL4AAAAAAAAA&bo=EAYCAgAAAAADBzQ!&rf=viewer_4" width="700">  
-4.隐藏导航栏
-(1)tabbar切换隐藏导航栏：常见APP中切换至我的界面，隐藏导航栏，显示状态栏；切换到其他界面，显示导航栏；
-(2)界面跳转隐藏导航栏  
+# 4.隐藏导航栏  
+(1)tabbar切换隐藏导航栏：常见APP中切换至我的界面，隐藏导航栏，显示状态栏；切换到其他界面，显示导航栏；  
+(2)界面跳转隐藏导航栏；  
 ### 说明：  
 选项卡控制器为MainTabbarController  
 各模块控制器为  
@@ -63,7 +63,7 @@ addChild(MessageViewController(), title: "消息", imageName: "tabbar_message_ce
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/uEF7LkKvCigllK.1NRcXYL0HosLtmUjPctBG4xw.s3c!/b/dFQBAAAAAAAA&bo=AAYeBAAAAAADBz4!&rf=viewer_4" width="700"> 
 # 6.OC代码  
 
-# 7.storyboard  
+# 7.storyboard reference  
 (1)设置主window，Main Interface为Main；  
 (2)删除Main.storyboard无用控制器；  
 (3)在Main中拖入TabbarController，勾选Is Initial View Controller；  
