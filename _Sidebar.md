@@ -1,5 +1,5 @@
 ## Swift
-* [01-String](https://github.com/huhuan1992/huhuan/wiki/initProject)
+* [01-String](https://github.com/huhuan1992/huhuan/wiki/String)
 * 
 
 ## Objective-C
