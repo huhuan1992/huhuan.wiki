@@ -14,5 +14,27 @@ tabbar_功能_highlighted@2x.png
 tabbar_功能_highlighted@3x.png
 # 3.导航栏控制器(UINavigationController)  
 (1)苹果导航栏图标尺寸
-<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/ukLpT.KQ*vrgxbgTgu8YflyK3.XO4cSPp*5xOJTi3VM!/b/dL4AAAAAAAAA&bo=EAYCAgAAAAADBzQ!&rf=viewer_4" width="700">
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/ukLpT.KQ*vrgxbgTgu8YflyK3.XO4cSPp*5xOJTi3VM!/b/dL4AAAAAAAAA&bo=EAYCAgAAAAADBzQ!&rf=viewer_4" width="700">  
+# 4.Swift代码  
+(1)创建继承自UITabBarController的控制器MainTabbarController
+(2)封装添加子控制器的方法
+```
+// Swift 支持方法的重载
+// 方法的重载: 方法名称相同，但是参数不同， --> 1.参数的类型不同  2.参数的个数不同
+// private在当前文件中可以访问，但是其他文件不能访问
+private func addChild(_ childController: UIViewController, title : String, imageName : String) {
+     // 1.设置子控制器的属性
+     childController.title = title
+     childController.tabBarItem.image = UIImage(named: imageName)
+     childController.tabBarItem.selectedImage = UIImage(named: imageName + "_highlighted")
+        
+      // 2.包装导航栏控制器
+      let childNav = UINavigationController(rootViewController: childController)
+        
+      // 3.添加控制器
+        addChild(childNav)
+    }
+```
+
+# 5.OC代码
  
