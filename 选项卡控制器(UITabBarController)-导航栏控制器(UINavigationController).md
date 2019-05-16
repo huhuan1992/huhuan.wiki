@@ -26,8 +26,15 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/ukLpT.KQ*vrgxbgTgu8YflyK3.XO4cSPp*5xOJTi3VM!/b/dL4AAAAAAAAA&bo=EAYCAgAAAAADBzQ!&rf=viewer_4" width="700">  
 4.隐藏导航栏
 (1)tabbar切换隐藏导航栏：常见APP中切换至我的界面，隐藏导航栏，显示状态栏；切换到其他界面，显示导航栏；
-(2)界面跳转隐藏导航栏
-# 4.Swift代码  
+(2)界面跳转隐藏导航栏  
+### 说明：  
+选项卡控制器为MainTabbarController  
+各模块控制器为  
+首页HomeViewController  
+消息MessageViewController  
+发现DiscoverViewController  
+我的ProfileViewController
+# 5.Swift代码  
 (1)创建继承自UITabBarController的控制器MainTabbarController  
 (2)封装添加子控制器的方法
 ```
@@ -54,15 +61,15 @@ addChild(MessageViewController(), title: "消息", imageName: "tabbar_message_ce
 ```  
 截图：  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/uEF7LkKvCigllK.1NRcXYL0HosLtmUjPctBG4xw.s3c!/b/dFQBAAAAAAAA&bo=AAYeBAAAAAADBz4!&rf=viewer_4" width="700"> 
-# 5.OC代码  
+# 6.OC代码  
 
-# 6.storyboard  
-(1)设置主window，Main Interface为Main；
-(2)删除Main.storyboard无用控制器；
-(3)在Main中拖入TabbarController，勾选Is Initial View Controller；
-(4)拖入4个Navigation Controller，选中TabbarController，右键，由view controllers到4个Navigation Controller连线；
-(5)选中Navigation Controller中Tabbar，设置文字、图片、选中图片；
-(6)将每个模块单独分出一个storyboard，及storyboard reference：选中Navigation Controller和对应的Root View Controller，Edit -- Refactor to Storyboard -- 重新命名
-(7)
-(8)
+# 7.storyboard  
+(1)设置主window，Main Interface为Main；  
+(2)删除Main.storyboard无用控制器；  
+(3)在Main中拖入TabbarController，勾选Is Initial View Controller；  
+(4)拖入4个Navigation Controller，选中TabbarController，右键，由view controllers到4个Navigation Controller连线；  
+(5)选中Navigation Controller中Tabbar，设置文字、图片、选中图片；  
+(6)将每个模块单独分出一个storyboard，及storyboard reference：选中Navigation Controller和对应的Root View Controller，Edit -- Refactor to Storyboard -- 重新命名，放到对应模块中；  
+(7)设置TabbarController的Class为MainTabbarController；  
+(8)设置Home.storyboard的Class为HomeViewController；Message.storyboard的Class为MessageViewController...
  
