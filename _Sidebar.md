@@ -1,6 +1,6 @@
 ## Swift
 * [01-String](https://github.com/huhuan1992/huhuan/wiki/String)
-* [02-break、return、continue](https://github.com/huhuan1992/huhuan/wiki/break、return、continue/_edit)
+* [02-break、return、continue](https://github.com/huhuan1992/huhuan/wiki/break、return、continue)
 
 ## Objective-C
 * 
