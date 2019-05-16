@@ -15,3 +15,4 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 (1)选中工程 -- TARGETS -- Main Interface -- 设置对应storyboard(一般设置Main.storyboard)  
 (2)Main.storyboard默认展示ViewController  
 (2.1)删除默认ViewController  
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/HCzfdqnLEFb2gfpuaNHC7DwrPM27074voqJITCC6c6Q!/b/dIMAAAAAAAAA&bo=OAR5BAAAAAADB2M!&rf=viewer_4" width="500"> 
