@@ -54,5 +54,15 @@ addChild(MessageViewController(), title: "消息", imageName: "tabbar_message_ce
 ```  
 截图：  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/uEF7LkKvCigllK.1NRcXYL0HosLtmUjPctBG4xw.s3c!/b/dFQBAAAAAAAA&bo=AAYeBAAAAAADBz4!&rf=viewer_4" width="700"> 
-# 5.OC代码
+# 5.OC代码  
+
+# 6.storyboard  
+(1)设置主window，Main Interface为Main；
+(2)删除Main.storyboard无用控制器；
+(3)在Main中拖入TabbarController，勾选Is Initial View Controller；
+(4)拖入4个Navigation Controller，选中TabbarController，右键，由view controllers到4个Navigation Controller连线；
+(5)选中Navigation Controller中Tabbar，设置文字、图片、选中图片；
+(6)将每个模块单独分出一个storyboard，及storyboard reference：选中Navigation Controller和对应的Root View Controller，Edit -- Refactor to Storyboard -- 重新命名
+(7)
+(8)
  
