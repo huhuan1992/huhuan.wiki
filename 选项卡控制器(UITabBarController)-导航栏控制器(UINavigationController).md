@@ -69,7 +69,7 @@ addChild(MessageViewController(), title: "消息", imageName: "tabbar_message_ce
 (3)在Main中拖入TabbarController，勾选Is Initial View Controller；  
 (4)拖入4个Navigation Controller，选中TabbarController，右键，由view controllers到4个Navigation Controller连线；  
 (5)选中Navigation Controller中Tabbar，设置文字、图片、选中图片；  
-(6)将每个模块单独分出一个storyboard，及storyboard reference：选中Navigation Controller和对应的Root View Controller，Edit -- Refactor to Storyboard -- 重新命名，放到对应模块中；  
+(6)将每个模块单独分出一个storyboard，即storyboard reference：选中Navigation Controller和对应的Root View Controller，Edit -- Refactor to Storyboard -- 重新命名，放到对应模块中；  
 (7)设置TabbarController的Class为MainTabbarController；  
-(8)设置Home.storyboard的Class为HomeViewController；Message.storyboard的Class为MessageViewController...
+(8)设置Home.storyboard的Class为HomeViewController；Message.storyboard的Class为MessageViewController等等...
  
