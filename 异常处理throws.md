@@ -11,7 +11,7 @@ do {
 方式二：try?方式(常用方式) 系统帮助我们处理异常，如果该方法出现了异常，则该方法返回nil，如果没有异常，则返回对应的对象
 ```
 guard let anyObject = try? JSONSerialization.data(withJSONObject: "", options: .prettyPrinted) else {
-            return
+     return
 }
 ```
 方式三：try!方式(不建议，非常危险) 直接告诉系统，该方法没有异常，注意: 如果该方法出现了异常，那么程序崩溃
