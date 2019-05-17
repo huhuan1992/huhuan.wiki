@@ -21,11 +21,23 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 
 ```  
-(4)调整tabBar  
+(4)调整tabBar的代码应写在viewWillAppear中，如设置tabBar下标为2不可与用户交互，如果实现方法写在viewDidLoad中，会在调用viewWillAppear时，将tabBar调回原样： 
 ```
 override func viewWillAppear(_ animated: Bool) {
     super.viewWillAppear(animated)
     //调整tabBar
+    guard let count = tabBar.items?.count else {
+        print("tabBar没有自控制器")
+        return
+    }
+    // 遍历所有的item
+    for i in 0..<count {
+        // 如果下标值是2，则该item不可以和用户交互
+        if i == 2 {
+            let item = tabBar.items![i]
+            item.isEnabled = false
+        }
+     }
 }
 ```
 # 3.导航栏控制器(UINavigationController)  
