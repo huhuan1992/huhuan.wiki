@@ -20,6 +20,13 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
    return true
 }
 
+```  
+(4)调整tabBar  
+```
+override func viewWillAppear(_ animated: Bool) {
+    super.viewWillAppear(animated)
+    //调整tabBar
+}
 ```
 # 3.导航栏控制器(UINavigationController)  
 (1)苹果导航栏图标尺寸
