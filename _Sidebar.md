@@ -6,7 +6,8 @@
 
 ## Objective-C
 * 
-
+## 常用知识点
+* [01-center、bounds、frame](https://github.com/huhuan1992/huhuan/wiki/String)
 ## 项目
 * [01-初始化项目](https://github.com/huhuan1992/huhuan/wiki/initProject)
 * [02-新闻类项目基本框架](https://github.com/huhuan1992/huhuan/wiki/项目基本框架)
