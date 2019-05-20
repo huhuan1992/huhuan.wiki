@@ -11,7 +11,7 @@
 
 ## 常用知识点
 * [01-center、bounds、frame](https://github.com/huhuan1992/huhuan/wiki/center、bounds、frame)
-* [02-分类、类扩展](https://github.com/huhuan1992/huhuan/wiki/分类、类扩展)
+* [02-Category(分类\类别\类目)、Extension(匿名分类\类扩展\延展)](https://github.com/huhuan1992/huhuan/wiki/Category(分类%5C类别%5C类目)、Extension(匿名分类、类扩展、延展))
 * [03-给系统类扩充构造函数](https://github.com/huhuan1992/huhuan/wiki/给系统类扩充构造函数)
 * [04-类方法](https://github.com/huhuan1992/huhuan/wiki/类方法)
 
