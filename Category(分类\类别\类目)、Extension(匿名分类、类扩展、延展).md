@@ -43,4 +43,18 @@ Class：选择给哪个类扩充分类
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/plhZFeNYqGB*8p*ML4adY5CUM7snxx7KsS*qiB16*Fg!/b/dDQBAAAAAAAA&bo=LARSAQAAAAADJ3k!&rf=viewer_4" width = 400>  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QH3RHn.XZ4qSDiVH4JVt3gXTjBAcv7jrKU9IxIYU6CE!/b/dIQAAAAAAAAA&bo=RgS4AgAAAAADN.o!&rf=viewer_4" width = 400>  
 (3)可以在分类中访问原有类.h中的属性；  
-(4)注意：如果分类中有和原有类同名的方法，会调用分类中的方法；也就是说会忽略原有类的方法；在开发中尽量不要这样写；
+(4)注意：如果分类中有和原有类同名的方法，会调用分类中的方法；也就是说会忽略原有类的方法；在开发中尽量不要这样写；  
+(5)如果多个分类中都有和原有类中同名的方法，那么调用该方法时执行谁由编译器决定，会执行最后一个参与编译的分类中的方法；  
+文件编译顺序：TARGETS -- Build Phases -- Compile Sources，编译的顺序是里面的文件顺序；  
+(6)方法的调用顺序：按照 分类 -- 本类 -- 父类 顺序类查找方法，某类中有该方法时，调用该类中的方法；  
+
+# 5.Extension(匿名分类、类扩展、延展)  
+(1)为某个类扩充私有的成员变量和方法；  
+(2)格式：  
+```
+@interface 类名 ()
+@end
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/vb5CTOMswPxEM75zHf7*e.x5WdFUcrZmoU70rvn2WqA!/b/dFMBAAAAAAAA&bo=IgPsAQAAAAADB.4!&rf=viewer_4" width = 400>
+```
+对比分类, 就少了一个分类名称,因此也有人称它为”匿名分类”，是Category的特例  
+(3)
