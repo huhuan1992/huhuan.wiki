@@ -1,4 +1,4 @@
-Swift4
+Swift4  
 推荐写法：#selector(类名.方法名)  
 注意：方法名前必须加@objc  
 ```
