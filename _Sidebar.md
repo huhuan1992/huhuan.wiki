@@ -6,7 +6,7 @@
 * [05-UIButton](https://github.com/huhuan1992/huhuan/wiki/UIButton)
 
 ## Objective-C
-* [01-Category(分类\类别\类目)、Extension(匿名分类\类扩展\延展)](https://github.com/huhuan1992/huhuan/wiki/Category(分类%5C类别%5C类目)、Extension(匿名分类、类扩展、延展))
+* 
 
 
 ## 常用知识点
