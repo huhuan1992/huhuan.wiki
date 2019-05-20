@@ -54,7 +54,6 @@ Class：选择给哪个类扩充分类
 ```
 @interface 类名 ()
 @end
-<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/vb5CTOMswPxEM75zHf7*e.x5WdFUcrZmoU70rvn2WqA!/b/dFMBAAAAAAAA&bo=IgPsAQAAAAADB.4!&rf=viewer_4" width = 400>
 ```
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/vb5CTOMswPxEM75zHf7*e.x5WdFUcrZmoU70rvn2WqA!/b/dFMBAAAAAAAA&bo=IgPsAQAAAAADB.4!&rf=viewer_4" width = 400>  
 对比分类, 就少了一个分类名称,因此也有人称它为”匿名分类”，是Category的特例  
-(3)
