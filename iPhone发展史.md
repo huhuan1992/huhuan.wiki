@@ -32,7 +32,8 @@ https://baike.baidu.com/item/iPhone%206s/6733676?fromtitle=iphone6s&fromid=13845
 是美国苹果公司在北京时间2014年9月10日推出的一款智能手机。使用5.5英寸屏幕，于2014年10月17日在中国内地上市。  
 https://baike.baidu.com/item/iPhone%206%20Plus/15512511?fromtitle=iphone6%20plus&fromid=15598655&fr=aladdin  
 ### 12.iPhone 6s Plus  
-北京时间2015年9月10日发布iPhone 6s Plus。除了原有的金色，银色，深空灰并推出玫瑰金，屏幕采用高强度的Ion-X玻璃，处理器采用A9+M9处理器，CPU性能比A8提升70%，图形性能提升90%，后置摄像头1200万像素，前置摄像头为500万像素。摄像头对焦更加准确，CMOS采用了类似三星的“深槽隔离”技术，支持4K视频摄录。数据连接方面，支持23个频段的LTE网络，和2倍速度的Wi-Fi连接。  https://baike.baidu.com/item/iPhone%206s%20Plus/17000808?fr=aladdin  
+北京时间2015年9月10日发布iPhone 6s Plus。除了原有的金色，银色，深空灰并推出玫瑰金，屏幕采用高强度的Ion-X玻璃，处理器采用A9+M9处理器，CPU性能比A8提升70%，图形性能提升90%，后置摄像头1200万像素，前置摄像头为500万像素。摄像头对焦更加准确，CMOS采用了类似三星的“深槽隔离”技术，支持4K视频摄录。数据连接方面，支持23个频段的LTE网络，和2倍速度的Wi-Fi连接。  
+https://baike.baidu.com/item/iPhone%206s%20Plus/17000808?fr=aladdin  
 ### 13.iPhone7  
 是Apple第10代手机，北京时间2016年9月8日凌晨1点在美国旧金山比尔·格雷厄姆市政礼堂2016年苹果秋季新品发布会上发布。  
 https://baike.baidu.com/item/iPhone%207/3668739?fr=aladdin  
