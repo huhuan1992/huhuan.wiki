@@ -34,17 +34,23 @@ https://baike.baidu.com/item/iPhone%206%20Plus/15512511?fromtitle=iphone6%20plus
 ### 12.iPhone 6s Plus  
 北京时间2015年9月10日发布iPhone 6s Plus。除了原有的金色，银色，深空灰并推出玫瑰金，屏幕采用高强度的Ion-X玻璃，处理器采用A9+M9处理器，CPU性能比A8提升70%，图形性能提升90%，后置摄像头1200万像素，前置摄像头为500万像素。摄像头对焦更加准确，CMOS采用了类似三星的“深槽隔离”技术，支持4K视频摄录。数据连接方面，支持23个频段的LTE网络，和2倍速度的Wi-Fi连接。  https://baike.baidu.com/item/iPhone%206s%20Plus/17000808?fr=aladdin  
 ### 13.iPhone7  
-是Apple第10代手机，北京时间2016年9月8日凌晨1点在美国旧金山比尔·格雷厄姆市政礼堂2016年苹果秋季新品发布会上发布。  https://baike.baidu.com/item/iPhone%207/3668739?fr=aladdin  
+是Apple第10代手机，北京时间2016年9月8日凌晨1点在美国旧金山比尔·格雷厄姆市政礼堂2016年苹果秋季新品发布会上发布。  
+https://baike.baidu.com/item/iPhone%207/3668739?fr=aladdin  
 ### 14.iPhone7 Plus  
-是苹果7升级版手机，北京时间2016年9月8日2016苹果秋季新品发布会上发布。  https://baike.baidu.com/item/iPhone%207%20Plus/15595891?fr=aladdin  
+是苹果7升级版手机，北京时间2016年9月8日2016苹果秋季新品发布会上发布。  
+https://baike.baidu.com/item/iPhone%207%20Plus/15595891?fr=aladdin  
 ### 15.iPhone8  
-是Apple第11代手机，北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院举行苹果新品发布会上发布的年度旗舰手机。  https://baike.baidu.com/item/iPhone%208/824799?fr=aladdin  
+是Apple第11代手机，北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院举行苹果新品发布会上发布的年度旗舰手机。  
+https://baike.baidu.com/item/iPhone%208/824799?fr=aladdin  
 ### 16.iPhone8 Plus  
-是Apple第11代手机，北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院举行苹果新品发布会上发布。  https://baike.baidu.com/item/iPhone%208%20Plus/19912821  
+是Apple第11代手机，北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院举行苹果新品发布会上发布。  
+https://baike.baidu.com/item/iPhone%208%20Plus/19912821  
 ### 17.iPhone X  
-是美国Apple于北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院会上发布的新机型。其中“X”是罗马数字“10”的意思，代表着苹果向iPhone问世十周年致敬。属于高端版机型，采用全新设计，搭载色彩锐利的OLED屏幕，配备升级后的相机，可使用3D面部识别（Face ID）传感器解锁手机，支持AirPower（空中能量）无线充电。  https://baike.baidu.com/item/iPhone%20X/22117423?fr=aladdin  
+是美国Apple于北京时间2017年9月13日凌晨1点，在Apple Park新总部的史蒂夫·乔布斯剧院会上发布的新机型。其中“X”是罗马数字“10”的意思，代表着苹果向iPhone问世十周年致敬。属于高端版机型，采用全新设计，搭载色彩锐利的OLED屏幕，配备升级后的相机，可使用3D面部识别（Face ID）传感器解锁手机，支持AirPower（空中能量）无线充电。  
+https://baike.baidu.com/item/iPhone%20X/22117423?fr=aladdin  
 ### 18.iPhone XR  
-是美国Apple于2018年9月13日凌晨，iPhone XR在2018苹果秋季新品发布会上正式发布，搭载7nm工艺的A12仿生芯片，采用TrueDepth摄像头，支持Face ID功能。  https://baike.baidu.com/item/iPhone%20XR/22870356?fr=aladdin  
+是美国Apple于2018年9月13日凌晨，iPhone XR在2018苹果秋季新品发布会上正式发布，搭载7nm工艺的A12仿生芯片，采用TrueDepth摄像头，支持Face ID功能。  
+https://baike.baidu.com/item/iPhone%20XR/22870356?fr=aladdin  
 ### 19.iPhone XS  
 2018年9月13日凌晨，iPhone XS在2018苹果秋季新品发布会上正式发布；在中国特别推出双SIM卡的iPhone XS max手机，其他地区为eSIM卡。搭载了5.8英寸OLED屏幕，分辨率为2436*1125，具备458PPi，最高拥有512GB的容量。  
 https://baike.baidu.com/item/iPhone%20XS/22794856?fr=aladdin  
