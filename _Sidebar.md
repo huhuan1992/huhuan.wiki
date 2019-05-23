@@ -19,6 +19,7 @@
 * [03-给系统类扩充构造函数](https://github.com/huhuan1992/huhuan/wiki/给系统类扩充构造函数)
 * [04-类方法](https://github.com/huhuan1992/huhuan/wiki/类方法)
 * [05-Selector](https://github.com/huhuan1992/huhuan/wiki/事件监听Selector)
+* [06-屏幕适配](https://github.com/huhuan1992/huhuan/wiki/屏幕适配)
 
 ## 项目
 * [01-初始化项目](https://github.com/huhuan1992/huhuan/wiki/initProject)
