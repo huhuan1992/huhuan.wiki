@@ -1,0 +1,14 @@
+# UIApplication：应用程序  
+1.每一个应用都有自己的UIApplication对象，而且是单例；  
+2.获取UIApplication对象：
+```
+Swift
+UIApplication.shared  
+OC
+[UIApplication sharedApplication]
+```
+3.一个iOS程序启动后创建的第一个对象就是UIApplication对象；  
+4.利用UIApplication对象，能进行一些应用级别的操作；  
+# UIApplication的常用属性  
+1.设置应用程序图标右上角的红色提醒数字applicationIconBadgeNumber  
+2.
