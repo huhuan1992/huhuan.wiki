@@ -22,6 +22,7 @@
 * [06-屏幕适配](https://github.com/huhuan1992/huhuan/wiki/屏幕适配)
 * [07-Xcode10 代码块](https://github.com/huhuan1992/huhuan/wiki/Xcode10-代码块)
 * [08-UIApplication](https://github.com/huhuan1992/huhuan/wiki/UIApplication)
+* [09-OC main.m、Swift @UIApplicationMain](https://github.com/huhuan1992/huhuan/wiki/OC--main.m、Swift---@UIApplicationMain)
 
 ## 项目
 * [01-初始化项目](https://github.com/huhuan1992/huhuan/wiki/initProject)
