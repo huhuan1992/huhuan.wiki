@@ -21,18 +21,18 @@ application.applicationIconBadgeNumber = 10
 OC
 [UIApplication sharedApplication].applicationIconBadgeNumber = 10;
 float systemVersion = [[[UIDevice currentDevice] systemVersion] floatValue];
-    if (systemVersion >= 8.0 && systemVersion <= 10.0)
-    {
-        UIUserNotificationSettings *notification = [UIUserNotificationSettings settingsForTypes:UIUserNotificationTypeBadge categories:nil];
-        [[UIApplication sharedApplication] registerUserNotificationSettings:notification];
-    }
-    else
-    {
-        UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
-        [center requestAuthorizationWithOptions:UNAuthorizationOptionBadge completionHandler:^(BOOL granted, NSError * _Nullable error) {
+if (systemVersion >= 8.0 && systemVersion <= 10.0)
+{
+    UIUserNotificationSettings *notification = [UIUserNotificationSettings settingsForTypes:UIUserNotificationTypeBadge categories:nil];
+    [[UIApplication sharedApplication] registerUserNotificationSettings:notification];
+}
+else
+{
+    UNUserNotificationCenter *center = [UNUserNotificationCenter currentNotificationCenter];
+    [center requestAuthorizationWithOptions:UNAuthorizationOptionBadge completionHandler:^(BOOL granted, NSError * _Nullable error) {
             
-        }];
-    }
+     }];
+}
  
 ```
 2.设置联网指示器的可见性  
