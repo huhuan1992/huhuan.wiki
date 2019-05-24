@@ -23,6 +23,7 @@
 * [07-Xcode10 代码块](https://github.com/huhuan1992/huhuan/wiki/Xcode10-代码块)
 * [08-UIApplication](https://github.com/huhuan1992/huhuan/wiki/UIApplication)
 * [09-OC main.m、Swift @UIApplicationMain](https://github.com/huhuan1992/huhuan/wiki/OC--main.m、Swift---@UIApplicationMain)
+* [系统库头文件中：NS_AVAILABLE、NS_DEPRECATED](https://github.com/huhuan1992/huhuan/wiki/系统库头文件中：可用-NS_AVAILABLE和弃用NS_DEPRECATED)
 
 ## 项目
 * [01-初始化项目](https://github.com/huhuan1992/huhuan/wiki/initProject)
