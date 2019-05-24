@@ -35,4 +35,11 @@ float systemVersion = [[[UIDevice currentDevice] systemVersion] floatValue];
     }
  
 ```
-2.设置联网指示器的可见性
+2.设置联网指示器的可见性  
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QXVMozvMRY5*sS49r7A9vKDgkqikR49CRhl42Pp.kBU!/b/dDIBAAAAAAAA&bo=rgJ2AAAAAAADB*g!&rf=viewer_4" width=300> 
+```
+Swift
+UIApplication.shared.isNetworkActivityIndicatorVisible = true
+OC 
+[UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
+```
