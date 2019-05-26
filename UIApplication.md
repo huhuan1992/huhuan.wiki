@@ -10,7 +10,7 @@ OC
 3.一个iOS程序启动后创建的第一个对象就是UIApplication对象；  
 4.利用UIApplication对象，能进行一些应用级别的操作；  
 # UIApplication的常用属性  
-1.设置应用程序图标右上角的红色提醒数字applicationIconBadgeNumber，运行程序后，要允许接收推送，才有效  
+### 1.设置应用程序图标右上角的红色提醒数字applicationIconBadgeNumber，运行程序后，要允许接收推送，才有效  
 ```
 Swift
 let application = UIApplication.shared
@@ -35,7 +35,7 @@ else
 }
  
 ```
-2.设置联网指示器的可见性  
+### 2.设置联网指示器的可见性  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QXVMozvMRY5*sS49r7A9vKDgkqikR49CRhl42Pp.kBU!/b/dDIBAAAAAAAA&bo=rgJ2AAAAAAADB*g!&rf=viewer_4" width=300> 
 ```
 Swift
@@ -43,7 +43,7 @@ UIApplication.shared.isNetworkActivityIndicatorVisible = true
 OC 
 [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
 ```
-3.状态栏 
+### 3.状态栏 
 从iOS7之后，系统提供2种管理状态栏的方式  
 1. 通过UIViewController管理(每一个UIViewController都可以拥有自己不同的状态栏)  
 2. 通过UIApplication管理(一个应用程序的状态栏统一由它管理)   
@@ -68,3 +68,29 @@ OC
 
 ```
 (1)如果该控制器UIViewController由导航UINavgationController来管理，那么在控制器中设置preferredStatusBarStyle没有作用，因为由UINavigationController自己管理状态栏；  
+### 4.打开网页openURL:  
+UIApplication有个功能十分强大的openURL:方法  
+``` 
+- (BOOL)openURL:(NSURL *)url; 
+
+[[UIApplication sharedApplication] openURL:[NSURL URLWithString:@""] options:@{UIApplicationOpenURLOptionUniversalLinksOnly : @YES}  completionHandler:^(BOOL success) {
+        
+    }];
+UIApplicationOpenURLOptionUniversalLinksOnly ???
+
+//打电话  
+
+//发短信
+
+//发邮件 
+
+//打开一个网页
+
+```
+# UIApplication和delegate  
+所有的移动操作系统都有个致命的缺点，APP很容易受到打扰，比如一个来电或锁屏会导致APP进入后台，甚至被终止。在受到干扰时，会产生一些系统事件，这时Application会通知它的delegate对象，让delegate代理来处理这些系统事件。  
+### delegate可处理的事件包括：  
+* 应用程序的生命周期事件(如程序启动和关闭)  
+* 系统事件(如来电)  
+* 内存警告  
+UIApplication代理协议UIApplicationDelegate  
