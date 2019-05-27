@@ -8,6 +8,7 @@ UIStoryboard *storyboard = [UIStoryboard storyboardWithName:@"名称" bundle:nil
 ### 2.加载storyboard箭头指向的控制器  
 
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/LqNDBROZ33PSyO0sPM1oF5evyfbYVZlTGV0Z3xeZE7M!/b/dAcBAAAAAAAA&bo=3gUyBAAAAAADB88!&rf=viewer_4" width=700>  
+
 ```
 UIViewController *vc = [storyboard instantiateInitialViewController];  
 如果没有箭头指向控制器，选中 is initial View Controller属性，就有了；
