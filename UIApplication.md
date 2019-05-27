@@ -33,7 +33,6 @@ else
             
     }];
 }
- 
 ```
 ### 2.设置联网指示器的可见性  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QXVMozvMRY5*sS49r7A9vKDgkqikR49CRhl42Pp.kBU!/b/dDIBAAAAAAAA&bo=rgJ2AAAAAAADB*g!&rf=viewer_4" width=300> 
@@ -85,8 +84,8 @@ UIApplicationOpenURLOptionUniversalLinksOnly ???
 //发邮件 
 
 //打开一个网页
+```  
 
-```
 # UIApplication和delegate  
 所有的移动操作系统都有个致命的缺点，APP很容易受到打扰，比如一个来电或锁屏会导致APP进入后台，甚至被终止。在受到干扰时，会产生一些系统事件，这时Application会通知它的delegate对象，让delegate代理来处理这些系统事件。  
 ### delegate可处理的事件包括：  
