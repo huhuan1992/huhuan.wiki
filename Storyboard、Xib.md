@@ -18,7 +18,24 @@ UIViewController *vc = [storyboard instantiateInitialViewController];
 UIViewController *vc = [storyboard instantiateViewControllerWithIdentifier:@"标识符"];  
 同时，需要设置对应storyboard文件“Storyboard ID”值与标识符相同；
 ```  
+
+# 通过xib加载控制器   
+### 1.创建xib文件  
+command+N，选择User Interface -- View  
   
+### 2.指定加载的xib文件
+```
+ViewController *vc = [[ViewController alloc] initWithNibName:@"名称" bundle:nil];//bundle:在哪个包目录下面，传nil，默认为mainBundle
+``` 
+(1)initWithNibName:如果指定了特定名称的xib，会去加载指定的xib；  
+(2)如果为nil：1.判断有没有跟当前控制器相同名称的xib，如果有，自己加载；如果没有，自动加载跟当前控制器相同名称且去掉Controller的xib；例如当前控制器为ViewController，有ViewController.xib，则加载它；如果没有加载View.xib；
+### 3.xib与控制器建立联系  
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/xfOlXJawyiDK0zIo7j6W6snfbLQ32InmOvYRweuzIa4!/b/dDYBAAAAAAAA&bo=Bwg4BAAAAAADBxE!&rf=viewer_4" width=700>  
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/JcvDimMtUxut5Ba3buEB43rE70uyMHCG2iqgDrM2QmU!/b/dFQBAAAAAAAA&bo=Rwc4BAAAAAADN24!&rf=viewer_4" width=700>  
+  
+  
+  
+
 7.xib和Storyboard对比  
 共同点：  
 (1)都用来描述软件界面  
