@@ -32,9 +32,8 @@ ViewController *vc = [[ViewController alloc] initWithNibName:@"名称" bundle:ni
 ### 3.xib与控制器建立联系  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/xfOlXJawyiDK0zIo7j6W6snfbLQ32InmOvYRweuzIa4!/b/dDYBAAAAAAAA&bo=Bwg4BAAAAAADBxE!&rf=viewer_4" width=700>  
 <img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/JcvDimMtUxut5Ba3buEB43rE70uyMHCG2iqgDrM2QmU!/b/dFQBAAAAAAAA&bo=Rwc4BAAAAAADN24!&rf=viewer_4" width=700>  
-  
-  
-  
+    
+注：init底层自动调用initWithNibName方法  
 
 7.xib和Storyboard对比  
 共同点：  
