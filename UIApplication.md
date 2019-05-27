@@ -93,3 +93,45 @@ UIApplicationOpenURLOptionUniversalLinksOnly ???
 * 系统事件(如来电)  
 * 内存警告  
 UIApplication代理协议UIApplicationDelegate  
+```
+代理方法：  
+// 应用程序启动完毕时调用
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    return YES;
+}
+
+// 应用程序失去焦点
+- (void)applicationWillResignActive:(UIApplication *)application {
+     // 不能与用户交互
+}
+
+// 应用程序进入后台时调用
+- (void)applicationDidEnterBackground:(UIApplication *)application {
+    
+}
+
+// 应用程序进入前台时调用
+- (void)applicationWillEnterForeground:(UIApplication *)application {
+    
+}
+
+// 应用程序获取焦点
+// 焦点：能否与用户进行交互
+- (void)applicationDidBecomeActive:(UIApplication *)application {
+    // 能够与用户交互了
+}
+
+// 当应用程序退出时候调用
+- (void)applicationWillTerminate:(UIApplication *)application {
+    
+}
+
+// 当应用程序收到内存警告时调用
+- (void)applicationDidReceiveMemoryWarning:(UIApplication *)application {
+    //清理缓存，图片视频等
+}
+```  
+(1)运行程序，启动完毕后调用didFinishLaunchingWithOptions:-->获取焦点applicationDidBecomeActive  
+(2)按Home键，经历失去焦点applicationWillResignActive-->进入后台applicationDidEnterBackground  
+(3)再点程序启动(为杀死状态)，进入前台applicationWillEnterForeground-->获取焦点applicationDidBecomeActive  
+(4)按2下Home键，杀死程序，失去焦点applicationWillResignActive-->进入后台applicationDidEnterBackground-->杀死applicationWillTerminate  
