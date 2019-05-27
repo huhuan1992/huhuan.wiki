@@ -35,19 +35,19 @@ else
 }
 ```
 ### 2.设置联网指示器的可见性  
-<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QXVMozvMRY5*sS49r7A9vKDgkqikR49CRhl42Pp.kBU!/b/dDIBAAAAAAAA&bo=rgJ2AAAAAAADB*g!&rf=viewer_4" width=300> 
+<img src="http://m.qpic.cn/psb?/V101DxLS17iEyz/QXVMozvMRY5*sS49r7A9vKDgkqikR49CRhl42Pp.kBU!/b/dDIBAAAAAAAA&bo=rgJ2AAAAAAADB*g!&rf=viewer_4" width=300>   
 ```
 Swift
 UIApplication.shared.isNetworkActivityIndicatorVisible = true
 OC 
 [UIApplication sharedApplication].networkActivityIndicatorVisible = YES;
-```
+```  
 ### 3.状态栏 
 从iOS7之后，系统提供2种管理状态栏的方式  
 1. 通过UIViewController管理(每一个UIViewController都可以拥有自己不同的状态栏)  
 2. 通过UIApplication管理(一个应用程序的状态栏统一由它管理)   
 3. 默认情况下，状态栏都是由UIViewController管理，提供2中方法，设置自己的状态栏  
-```
+```  
 Swift
 override var preferredStatusBarStyle: UIStatusBarStyle {
     return .lightContent
@@ -64,11 +64,10 @@ OC
 - (BOOL)prefersStatusBarHidden {
     return YES;
 }
-
-```
+```  
 (1)如果该控制器UIViewController由导航UINavgationController来管理，那么在控制器中设置preferredStatusBarStyle没有作用，因为由UINavigationController自己管理状态栏；  
 ### 4.打开网页openURL:  
-UIApplication有个功能十分强大的openURL:方法  
+UIApplication有个功能十分强大的openURL:方法    
 ``` 
 - (BOOL)openURL:(NSURL *)url; 
 
@@ -85,7 +84,6 @@ UIApplicationOpenURLOptionUniversalLinksOnly ???
 
 //打开一个网页
 ```  
-
 # UIApplication和delegate  
 所有的移动操作系统都有个致命的缺点，APP很容易受到打扰，比如一个来电或锁屏会导致APP进入后台，甚至被终止。在受到干扰时，会产生一些系统事件，这时Application会通知它的delegate对象，让delegate代理来处理这些系统事件。  
 ### delegate可处理的事件包括：  
