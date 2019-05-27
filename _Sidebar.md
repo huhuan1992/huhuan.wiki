@@ -11,6 +11,7 @@
 
 ## Objective-C
 * [01-load方法](https://github.com/huhuan1992/huhuan/wiki/load方法)
+* [02-loadView方法](https://github.com/huhuan1992/huhuan/wiki/loadView)
 
 
 ## 常用知识点
