@@ -29,6 +29,7 @@
 * [11-UIWindow](https://github.com/huhuan1992/huhuan/wiki/UIWindow)
 * [12-OC main.m、Swift @UIApplicationMain](https://github.com/huhuan1992/huhuan/wiki/OC--main.m、Swift---@UIApplicationMain)
 * [13-系统库头文件中：NS_AVAILABLE、NS_DEPRECATED](https://github.com/huhuan1992/huhuan/wiki/系统库头文件中：可用-NS_AVAILABLE和弃用NS_DEPRECATED)
+* [14-单例](https://github.com/huhuan1992/huhuan/wiki/单例)
 
 ## 项目
 * [01-初始化项目](https://github.com/huhuan1992/huhuan/wiki/initProject)
