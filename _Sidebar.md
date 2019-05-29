@@ -8,6 +8,7 @@
 * [03-异常处理throws](https://github.com/huhuan1992/huhuan/wiki/异常处理throws)
 * [04-正则表达式](https://github.com/huhuan1992/huhuan/wiki/正则表达式)
 * [05-UIButton](https://github.com/huhuan1992/huhuan/wiki/UIButton)
+* [05-闭包](https://github.com/huhuan1992/huhuan/wiki/闭包)
 
 ## Objective-C
 * [01-load方法](https://github.com/huhuan1992/huhuan/wiki/load方法)
