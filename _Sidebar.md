@@ -42,3 +42,4 @@
 * [04-网络](https://github.com/huhuan1992/huhuan/wiki/网络)
 * [05-Storyboard-Reference](https://github.com/huhuan1992/huhuan/wiki/Storyboard-Reference)
 * [06-访客视图](https://github.com/huhuan1992/huhuan/wiki/访客视图)
+* [07-自定义弹出控制器](https://github.com/huhuan1992/huhuan/wiki/自定义弹出控制器)
