@@ -34,16 +34,8 @@ NSLog(@"%@", c);
 }
 ```  
 ### 3.description陷阱  
-千万不要在description方法中同时使用%@和self，下面写法是错误的  
-```
-- (NSString *)description {
-    return [NSString stringWithFormat:@"%@", self];
-}
-```  
+千万不要在description方法中同时使用%@和self，会造成死循环；  
 
-### 3.description和%@  
-建议：在description方法中尽量不要使用self来获取成员变量：  
-因为如果你经常在description方法中使用self，可能一不小心就写成 %@,self ，会造成死循环；  
 如现有Person类，在main.h有如下代码：
 ```
 Person *p = [Person new];
