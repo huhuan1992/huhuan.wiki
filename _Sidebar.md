@@ -52,3 +52,4 @@
 * [09-新浪微博](https://github.com/huhuan1992/huhuan/wiki/新浪微博)
 * [10-UIWebView](https://github.com/huhuan1992/huhuan/wiki/UIWebView)
 * [11-时间处理](https://github.com/huhuan1992/huhuan/wiki/时间处理)
+* [12-MVVM](https://github.com/huhuan1992/huhuan/wiki/MVVM)
