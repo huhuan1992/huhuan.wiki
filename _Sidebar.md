@@ -58,3 +58,4 @@
 * [15-异步、同步](https://github.com/huhuan1992/huhuan/wiki/异步、同步)
 * [16-推送](https://github.com/huhuan1992/huhuan/wiki/推送)
 * [17-刷新](https://github.com/huhuan1992/huhuan/wiki/刷新)
+* [18-导航栏弹出提示Label](https://github.com/huhuan1992/huhuan/wiki/刷新新闻列表，从导航栏弹出提示Label)
